@@ -25,5 +25,3 @@ The model misses about 1 in 4 frauds. The test set has only 95 frauds, so scores
 3. Open http://127.0.0.1:8000/docs
 
 Docker, after training: `docker build -t fraud-api .` then `docker run -p 8000:8000 fraud-api`
-
-Built with help from Claude (AI assistant).
