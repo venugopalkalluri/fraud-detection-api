@@ -1,0 +1,10 @@
+{
+  "model": "xgboost",
+  "threshold": 0.84,
+  "test_pr_auc": 0.816,
+  "test_precision": 0.986,
+  "test_recall": 0.747,
+  "review_cost_eur": 5.0,
+  "test_loss_without_model_eur": 14766.31,
+  "test_loss_with_model_eur": 4172.28
+}
